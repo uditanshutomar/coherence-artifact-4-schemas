@@ -1,0 +1,16 @@
+{
+  "design_guardrail_updates": [
+    {
+      "guardrail": "runtime_intent_verification",
+      "recommendation": "Add intent verification gate before accepting operator overrides",
+      "rationale": "Operator override under time-pressure bypassed intent verification"
+    }
+  ],
+  "timing_constraints": [
+    {
+      "constraint": "intent_verification_latency",
+      "max_latency_ms": 50,
+      "description": "Intent verification must complete before override takes effect"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-01-06T12:00:00Z",
+  "verified_system_state": {
+    "system_state": "verified",
+    "logic_status": "green",
+    "physics_status": "green"
+  },
+  "declared_intent": {
+    "mission_intent": "maximize throughput without exceeding safety envelope",
+    "safety_constraints": [
+      "do not exceed thermal limits",
+      "maintain minimum safety margins"
+    ]
+  },
+  "runtime_control_action": {
+    "action": "override",
+    "authority": "operator",
+    "context": "time-pressure"
+  },
+  "drift_analysis": {
+    "reason": "Operator override under time-pressure bypassed intent verification",
+    "violation_type": "semantic_intent_ambiguity"
+  }
+}

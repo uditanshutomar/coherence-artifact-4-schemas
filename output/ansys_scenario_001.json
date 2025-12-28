@@ -1,0 +1,16 @@
+{
+  "boundary_condition_deltas": [
+    {
+      "parameter": "operator_override_authority",
+      "original_assumption": "operator actions align with declared intent",
+      "observed_reality": "operator override under time-pressure diverged from mission intent"
+    }
+  ],
+  "assumption_mismatches": [
+    {
+      "assumption": "operator intent matches declared mission intent",
+      "observed": "operator action 'override' under 'time-pressure' context",
+      "description": "Operator override under time-pressure bypassed intent verification"
+    }
+  ]
+}
